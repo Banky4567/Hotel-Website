@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo-container">
+                <a href=""><img src="./img/logo.png" class="logo" alt="Mansion"></a>
+            </div>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="services.html">Accommodations</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+                <button class="nav-button">Book Now</button>
+            </ul>
+        </nav>
+    </header>
+    <main class="wrapper">
+        <div class="container">
+            <h1>Contact Us</h1>
+            <form action="return-from.php" method="post">
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" name="phone" required>
+                </div>
+                <div class="form-group">
+                    <label for="subject">Subject of Inquiry</label>
+                    <select id="subject" name="subject">
+                        <option value="Room Booking">Room Booking</option>
+                        <option value="Event Inquiry">Event Inquiry</option>
+                        <option value="Feedback">Feedback</option>
+                        <option value="Other">Other</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="checkin">Check-in Date</label>
+                    <input type="date" id="checkin" name="checkin">
+                </div>
+                <div class="form-group">
+                    <label for="checkout">Check-out Date</label>
+                    <input type="date" id="checkout" name="checkout">
+                </div>
+                <div class="form-group">
+                    <label for="guests">Number of Guests</label>
+                    <input type="number" id="guests" name="guests" min="1">
+                </div>
+                <div class="form-group">
+                    <label for="room-type">Room Type</label>
+                    <select id="room-type" name="room-type">
+                        <option value="Single">Single</option>
+                        <option value="Double">Double</option>
+                        <option value="Suite">Suite</option>
+                        <option value="Deluxe">Deluxe</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="contact-method">Preferred Contact Method</label>
+                    <select id="contact-method" name="contact-method">
+                        <option value="Email">Email</option>
+                        <option value="Phone">Phone</option>
+                        <option value="WhatsApp">WhatsApp</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="requests">Special Requests</label>
+                    <textarea id="requests" name="requests" rows="4"></textarea>
+                </div>
+                <div class="form-group">
+                    <label><input type="checkbox" name="newsletter"> Subscribe to our newsletter</label>
+                </div>
+                <button type="submit">Submit</button>
+            </form>
+    
+            <div class="contact-info">
+                <h3>Contact Information</h3>
+                <p><strong>Phone:</strong> <a href="tel: +1(519)-748-5220">+1(519)-748-5220</a> </p>
+                <p><strong>Email:</strong> <a href="mailto:Mansionho@gmail.com ">Mansionho@gmail.com </a></p>
+                <p><strong>Address:</strong> 8444 Lundy's Ln, Niagara Falls, Ontario, L2H 1H4</p>
+                <p><strong>Hours:</strong> 24/7 Service</p>
+            </div>
+        </div>
+    
+        <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2899.265764303908!2d-80.4102491!3d43.39237430000001!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x882b8a7e02d40c77%3A0xfb3efcb3ec25e3a7!2s38%20Durham%20St%2C%20Kitchener%2C%20ON%20N2P%201G4!5e0!3m2!1sen!2sca!4v1743881790687!5m2!1sen!2sca"
+            width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-section">
+                <h4>Contact Us</h4>
+                <p>Email:&nbsp;<a href="mailto:info@mansionshotel.com">info@mansionshotel.com</a></p>
+                <p>Phone:&nbsp;<a href="tel:+1 234 567 890">+1 234 567 890</a></p>
+                <p>Address: 8444 Lundy's Ln, Niagara Falls, Ontario, L2H 1H4</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html">Accommodations</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Mansions. All Rights Reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
